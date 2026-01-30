@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">WhatsApp</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!-- Settings Titles -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_account">Account</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_avatar">Avatar</string>
+    <string name="settings_lists">Lists</string>
+    <string name="settings_chats">Chats</string>
+    <string name="settings_broadcasts">Broadcasts</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_storage">Storage and data</string>
+    <string name="settings_accessibility">Accessibility</string>
+    <string name="settings_language">App language</string>
+    <string name="settings_help">Help and feedback</string>
+    <string name="settings_invite">Invite a friend</string>
+    <string name="settings_updates">App updates</string>
+
+    <!-- Settings Subtitles -->
+    <string name="settings_account_sub">Security notifications, change number</string>
+    <string name="settings_privacy_sub">Block contacts, disappearing messages</string>
+    <string name="settings_avatar_sub">Create, edit, profile photo</string>
+    <string name="settings_lists_sub">Manage people and groups</string>
+    <string name="settings_chats_sub">Theme, wallpapers, chat history</string>
+    <string name="settings_broadcasts_sub">Manage lists and send broadcasts</string>
+    <string name="settings_notifications_sub">Message, group &amp; call tones</string>
+    <string name="settings_storage_sub">Network usage, auto-download</string>
+    <string name="settings_accessibility_sub">Increase contrast, animation</string>
+    <string name="settings_language_sub">English (device\'s language)</string>
+    <string name="settings_help_sub">Help center, contact us, privacy policy</string>
+
+    <!-- Profile & Meta -->
+    <string name="profile_name_placeholder">Uzair</string>
+    <string name="profile_status_placeholder">🖤😉 ان افتخر فيك</string>
+    <string name="from_meta">from</string>
+    <string name="meta">Meta</string>
+
+    <!-- Main Activity -->
+    <string name="search_hint">Ask Meta AI or Search</string>
+    <string name="chip_all">All</string>
+    <string name="chip_unread">Unread</string>
+    <string name="chip_favorites">Favorites</string>
+    <string name="chip_groups">Groups</string>
+
+    <!-- Status Fragment -->
+    <string name="status_title">Status</string>
+    <string name="status_my_status">My Status</string>
+    <string name="status_add_update">Tap to add status update</string>
+    <string name="status_viewed">Viewed updates</string>
+    <string name="status_muted">Muted updates</string>
+    <string name="channels_title">Channels</string>
+    <string name="channels_explore">Explore</string>
+    <string name="channels_stay_updated">Stay updated on topics that matter to you. Find channels to follow below.</string>
+
+    <!-- Calls Fragment -->
+    <string name="calls_title">Calls</string>
+    <string name="calls_create_link">Create call link</string>
+    <string name="calls_share_link">Share a link for your WhatsApp call</string>
+    <string name="calls_recent">Recent</string>
+</resources>

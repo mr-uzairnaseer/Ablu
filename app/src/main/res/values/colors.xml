@@ -1,0 +1,17 @@
+<resources>
+    <!-- Dark Mode Palette -->
+    <color name="colorPrimary">#1F2C34</color> <!-- Surface Color (Top/Bottom Bars) -->
+    <color name="colorPrimaryDark">#0B141A</color> <!-- Background Color -->
+    <color name="colorAccent">#25D366</color> <!-- Primary Green -->
+    
+    <color name="backgroundDark">#0B141A</color>
+    <color name="surfaceDark">#1F2C34</color>
+    <color name="secondaryGreen">#00A884</color>
+    
+    <color name="white">#E9EDEF</color> <!-- Off-white text -->
+    <color name="black">#0B141A</color> <!-- Background -->
+    <color name="lightGrey">#8696A0</color> <!-- Secondary text -->
+    <color name="textGrey">#8696A0</color>
+    <color name="searchBarColor">#2A3942</color>
+    <color name="gray">#8696A0</color>
+</resources>
